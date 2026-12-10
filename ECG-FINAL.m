@@ -190,19 +190,19 @@ figure;
 subplot(2,2,1);
 stem(t_resp,imp_cheby);
 grid on;
-title('Chebyshev Type I - Impulse Response h(n)');
+title('Impulse Response h(n)');
 xlabel('Time (s)');
 ylabel('Amplitude');
 
 subplot(2,2,2);
 stem(t_resp,stp_cheby);
 grid on;
-title('Chebyshev Type I - Step Response s(n)');
+title('Step Response s(n)');
 xlabel('Time (s)');
 ylabel('Amplitude');
 
 subplot(2,2,[3,4]);
-my_zplane(z_cheby,p_cheby,'IIR Chebyshev Type I and Notch - Pole-Zero');
+my_zplane(z_cheby,p_cheby,'IIR Chebyshev Type I and Notch (Pole-Zero)');
 
 
 % 7. ECG Signal Filtering + Validation
