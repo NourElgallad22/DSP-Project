@@ -311,14 +311,14 @@ nfft_stft=512;
 figure; %fig 8 stft spectrogram
 subplot(2,1,1);
 imagesc(t_stft,f_stft,20*log10(abs(S_noisy)+1e-12));
-axis xy; colorbar; clim([-60 10]);
+axis xy; colorbar; caxis([-60 10]);
 title('STFT Spectrogram - Noisy ECG');
 xlabel('Time (s)'); 
 ylabel('Frequency (Hz)');
 
 subplot(2,1,2);
 imagesc(t_stft,f_stft,20*log10(abs(S_cheby)+1e-12));
-axis xy; colorbar; clim([-60 10]);
+axis xy; colorbar; caxis([-60 10]);
 title('STFT Spectrogram - Chebyshev Type I + Notch Denoised ECG');
 xlabel('Time (s)'); 
 ylabel('Frequency (Hz)');
